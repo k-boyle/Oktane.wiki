@@ -7,7 +7,7 @@
   - [The Annotation](./Preconditions#the-annotation)
   - [The Precondition](./Preconditions#the-precondition)
   - [The Factory](./Preconditions#the-factory)
-  - [Add The Factory](./Preconditions#add-the-factory)
+  - [Adding The Factory](./Preconditions#adding-the-factory)
 - [Precondition Groups](./Preconditions#precondition-groups)
 - [Repeatable Annotations](./Preconditions#repeatable-annotations)
 - [Code Organisation](./Preconditions#code-organisation)
