@@ -1,6 +1,6 @@
-**[Home](./)**
+[Home](./)
 
-**[Preconditions](./Preconditions)**
+[Preconditions](./Preconditions)
 - [Overview](./Preconditions#overview)
 - [How It Works](./Preconditions#how-it-works)
 - [Creating A Precondition](./Preconditions#creating-a-precondition)
