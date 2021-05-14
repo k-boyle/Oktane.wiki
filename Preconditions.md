@@ -198,7 +198,7 @@ public @interface RequirePermission {
         RequirePermission[] value();
     }
 
-    class Precondition implements Precondition {
+    class PermissionPrecondition implements Precondition {
         ...
     }
 
