@@ -190,19 +190,19 @@ Preconditions need 3 (4 in the case of repeatable annotations) different classes
 ```java
 @Retention(RetentionPolicy.RUNTIME)
 @Target({ ElementType.TYPE, ElementType.METHOD })
-@Repeatable(RequirePermissionRepeatable.class)
+@Repeatable(Repeatable.class)
 public @interface RequirePermission {
     String value();
 
-    @interface RequirePermissionRepeatable {
+    @interface Repeatable {
         RequirePermission[] value();
     }
 
-    class RequirePermissionPrecondition implements Precondition {
+    class PermissionPrecondition implements Precondition {
         ...
     }
 
-    class RequirePermissionPreconditionFactory extends PreconditionFactory<RequirePermission> {
+    class Factory extends PreconditionFactory<RequirePermission> {
         ...
     }
 }
