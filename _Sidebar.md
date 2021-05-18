@@ -3,7 +3,7 @@
 - [Configuring The CommandHandler](./Home#configuring-the-commandhandler)
 - [Executing A Command](./Home#executing-a-command)
 
-[TypeParsers](.TypeParsers)
+[TypeParsers](./TypeParsers)
 - [Overview](./TypeParsers#overview)
 - [Creating A TypeParser](./TypeParsers#creating-a-typeparser)
 
